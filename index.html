@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Политика конфиденциальности — My Emotional</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #f9f9f7;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    header {
+      margin-bottom: 48px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #e0e0d8;
+    }
+
+    .app-name {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5a7a5a;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 8px;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #888;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #111;
+      margin: 36px 0 12px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: #333;
+    }
+
+    ul {
+      margin: 8px 0 12px 20px;
+      color: #333;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    .highlight {
+      background: #f0f5f0;
+      border-left: 3px solid #5a7a5a;
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      margin: 16px 0;
+    }
+
+    .highlight p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    a {
+      color: #5a7a5a;
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid #e0e0d8;
+      font-size: 13px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="app-name">Planning — приложение для планирования</div>
+      <h1>Политика конфиденциальности</h1>
+      <div class="updated">Последнее обновление: 11 июня 2026 г.</div>
+    </header>
+
+    <div class="highlight">
+      <p>Коротко: мы не продаём ваши данные, не передаём их рекламным сетям и собираем только то, что необходимо для работы приложения.</p>
+    </div>
+
+    <h2>1. Кто отвечает за данные</h2>
+    <p>
+      Приложение Planning разработано и поддерживается независимым разработчиком.
+      По всем вопросам, связанным с данными, обращайтесь: <a href="mailto:phone.frodolele@gmail.com">phone.frodolele@gmail.com</a>.
+    </p>
+
+    <h2>2. Какие данные мы собираем</h2>
+
+    <p><strong>Данные аккаунта (если вы привязываете аккаунт):</strong></p>
+    <ul>
+      <li>Email-адрес — для входа и восстановления доступа</li>
+      <li>Имя и фото из Google-аккаунта — если используется вход через Google</li>
+    </ul>
+
+    <p><strong>Данные планирования:</strong></p>
+    <ul>
+      <li>Задачи, которые вы создаёте (названия, статусы, категории)</li>
+      <li>Недельные планы и прогресс</li>
+      <li>Регулярные задачи</li>
+    </ul>
+
+    <p><strong>Технические данные:</strong></p>
+    <ul>
+      <li>FCM-токен устройства — для отправки push-уведомлений</li>
+      <li>Часовой пояс — для корректного расписания напоминаний</li>
+      <li>Данные о крашах и ошибках (через Firebase Crashlytics)</li>
+      <li>Анонимные события использования — что делают пользователи в приложении (через Firebase Analytics). Данные не содержат текста задач</li>
+    </ul>
+
+    <p><strong>Данные гостевого режима:</strong></p>
+    <p>
+      Если вы используете приложение без привязки аккаунта, данные хранятся только на вашем устройстве.
+      Нам передаётся анонимный идентификатор Firebase (без имени и email).
+    </p>
+
+    <h2>3. Зачем мы используем эти данные</h2>
+    <ul>
+      <li>Синхронизация задач между устройствами (только при привязанном аккаунте)</li>
+      <li>Отправка push-уведомлений по расписанию, которое вы настроили</li>
+      <li>Диагностика ошибок и улучшение стабильности приложения</li>
+      <li>Анализ того, какие функции используются — чтобы делать приложение лучше</li>
+    </ul>
+
+    <h2>4. Кому мы передаём данные</h2>
+    <p>Мы используем следующие сервисы Google / Firebase:</p>
+    <ul>
+      <li><strong>Firebase Authentication</strong> — авторизация пользователей</li>
+      <li><strong>Firebase Cloud Messaging</strong> — push-уведомления</li>
+      <li><strong>Firebase Analytics</strong> — анонимная статистика использования</li>
+      <li><strong>Firebase Crashlytics</strong> — отчёты об ошибках</li>
+      <li><strong>Firebase Remote Config</strong> — настройка параметров приложения без обновления</li>
+    </ul>
+    <p>
+      Политика конфиденциальности Google: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.
+    </p>
+    <p>
+      Мы не продаём ваши данные. Мы не передаём данные рекламным сетям или третьим сторонам за пределами перечисленных сервисов.
+    </p>
+
+    <h2>5. Хранение и безопасность</h2>
+    <ul>
+      <li>Данные задач хранятся на серверах в зоне EU (PostgreSQL)</li>
+      <li>Передача данных осуществляется по HTTPS</li>
+      <li>Пароли не хранятся — используется Firebase Authentication</li>
+      <li>Анонимный аккаунт гостя не содержит персональных данных</li>
+    </ul>
+
+    <h2>6. Ваши права</h2>
+    <p>Вы можете в любой момент:</p>
+    <ul>
+      <li><strong>Удалить аккаунт и данные</strong> — напишите на <a href="mailto:phone.frodolele@gmail.com">phone.frodolele@gmail.com</a>, данные будут удалены в течение 30 дней</li>
+      <li><strong>Экспортировать данные</strong> — по запросу на email выше</li>
+      <li><strong>Отключить уведомления</strong> — в настройках приложения или системных настройках Android</li>
+      <li><strong>Отозвать доступ Google</strong> — в настройках Google-аккаунта → Безопасность → Сторонние приложения</li>
+    </ul>
+
+    <h2>7. Дети</h2>
+    <p>
+      Приложение не предназначено для детей до 13 лет. Мы не собираем намеренно данные лиц до 13 лет.
+      Если вы считаете, что ребёнок предоставил нам данные — свяжитесь с нами для их удаления.
+    </p>
+
+    <h2>8. Изменения политики</h2>
+    <p>
+      Если политика существенно изменится, мы уведомим об этом в приложении или по email (если он привязан).
+      Актуальная версия всегда доступна по этому адресу.
+    </p>
+
+    <h2>9. Контакт</h2>
+    <p>
+      Вопросы, запросы на удаление данных, жалобы:<br>
+      <a href="mailto:phone.frodolele@gmail.com">phone.frodolele@gmail.com</a>
+    </p>
+
+    <footer>
+      © 2026 Planning App. Все права защищены.
+    </footer>
+
+  </div>
+</body>
+</html>
